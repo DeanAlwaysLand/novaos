@@ -1,5 +1,5 @@
 {
-    "version": "2.5.1",
-    "notes": "Update task bar",
+    "version": "2.5.1-fix",
+    "notes": "Fix nova restart & bug fixes",
     "download_url": "https://github.com/DeanAlwaysLand/novaos/releases/download/Releases/main.py"
   }
